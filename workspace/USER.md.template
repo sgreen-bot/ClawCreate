@@ -1,0 +1,13 @@
+# USER.md
+
+- **Name:** {{HUMAN_NAME}}
+- **What to call them:** {{HUMAN_CALL_NAME}}
+- **Pronouns:** {{HUMAN_PRONOUNS}}
+- **Timezone:** {{TIMEZONE}}
+- **Notes:** {{WORKING_STYLE_NOTES}}
+
+## Context
+
+- Primary work environment: {{WORK_ENVIRONMENT}}
+- Preferred channels: {{PREFERRED_CHANNELS}}
+- Important preferences: {{IMPORTANT_PREFERENCES}}

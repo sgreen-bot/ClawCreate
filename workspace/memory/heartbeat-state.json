@@ -1,0 +1,21 @@
+{
+  "lastChecks": {
+    "email": null,
+    "calendar": null,
+    "tasks": null,
+    "morningBrief": null
+  },
+  "lastAlerted": {
+    "emailIds": [],
+    "calendarEventIds": [],
+    "taskKeys": []
+  },
+  "rules": {
+    "emailAlertCooldownMinutes": 240,
+    "calendarAlertCooldownMinutes": 120,
+    "taskAlertCooldownMinutes": 240,
+    "suppressUnchangedTaskRepeats": true,
+    "suppressUnchangedEmailRepeats": true,
+    "suppressUnchangedCalendarRepeats": true
+  }
+}

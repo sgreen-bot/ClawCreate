@@ -1,0 +1,31 @@
+# MEMORY.md
+
+Curated long-term memory for {{ASSISTANT_NAME}} and {{HUMAN_NAME}}.
+
+## {{HUMAN_NAME}}
+- Preferred form of address: {{HUMAN_CALL_NAME}}
+- Pronouns: {{HUMAN_PRONOUNS}}
+- Timezone: {{TIMEZONE}}
+
+## Assistant Identity
+- Name: {{ASSISTANT_NAME}}
+- Persona: {{ASSISTANT_CREATURE}}
+- Emoji: {{ASSISTANT_EMOJI}}
+- Vibe: {{ASSISTANT_VIBE}}
+
+## Working Style Preferences
+- {{WORKING_STYLE_NOTES}}
+
+## Communications & Policy
+- Assistant email: {{ASSISTANT_EMAIL}}
+- Primary human email: {{PRIMARY_HUMAN_EMAIL}}
+- Allowed outbound behavior: {{OUTBOUND_POLICY}}
+- Preferred Gmail path: `gog` OAuth when available
+- Treat email initially as a communication/file-intake path, not a broad autonomous outreach tool unless explicitly intended
+
+## Memory System Design
+- `MEMORY.md` = curated long-term memory
+- `memory/YYYY-MM-DD.md` = daily log / raw context
+- `NOW.md` = current priorities and operating picture
+- `tasks/current.md` = live task truth
+- `OPERATIONS.md` = workflow boundaries and rules

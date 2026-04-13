@@ -1,0 +1,22 @@
+[
+  {
+    "name": "assistant:weekday-morning-brief",
+    "schedule": { "kind": "cron", "expr": "0 8 * * 1-5", "tz": "{{TIMEZONE}}" },
+    "payload": {
+      "kind": "systemEvent",
+      "text": "Weekday morning brief: prepare the day using the live task file, current unread important email, and today's calendar. Read tasks/current.md as the task source of truth, avoid repeating already-surfaced stale items, and send a concise high-signal morning brief only if there is something meaningful to report."
+    },
+    "sessionTarget": "main",
+    "enabled": true
+  },
+  {
+    "name": "openclaw:update-check-email",
+    "schedule": { "kind": "cron", "expr": "0 8 * * *", "tz": "{{TIMEZONE}}" },
+    "payload": {
+      "kind": "systemEvent",
+      "text": "Daily reminder: check OpenClaw update status for the stable channel. If an update is available, gather the available version and summarize what changed if discoverable from local tools or project sources, then email the primary human with a concise update summary. If no update is available, do nothing."
+    },
+    "sessionTarget": "main",
+    "enabled": true
+  }
+]
